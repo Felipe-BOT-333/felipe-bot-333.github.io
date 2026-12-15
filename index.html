@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GN Stock - Autorização</title>
+</head>
+<body>
+  <h1>GN Stock</h1>
+  <p>Autorização recebida. Você já pode fechar esta página.</p>
+  <p>Código: <strong id="code"></strong></p>
+  <script>
+    var p = new URLSearchParams(window.location.search);
+    document.getElementById("code").textContent = p.get("code") || "nenhum";
+  </script>
+</body>
+</html>
